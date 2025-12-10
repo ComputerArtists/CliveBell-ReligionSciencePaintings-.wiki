@@ -17,7 +17,9 @@ Taste „s“ → manuell speichern
 
 Automatisches Speichern alle ~10 Sekunden (wenn das Bild besonders schön ist)
 
-### Optik: weiche ADD-Trails, Tag-Nacht-Zyklus, hypnotisch und ausstellungstauglich.
+### Optik:
+
+ weiche ADD-Trails, Tag-Nacht-Zyklus, hypnotisch und ausstellungstauglich.
 
 ## 2. [Evolution des Glaubens – Weltenbaum](EvolutionDesGlaubensWeltenbaum)
 Ein heiliger Baum wächst langsam vor deinen Augen. An seinen äußersten Enden blühen acht große religiöse Symbole wie leuchtende Früchte.
@@ -34,7 +36,7 @@ Taste „c“ → Farbthema wechseln (klassisch / neon / pastell / sepia)
 
 perfekt ausbalancierte Größe, sehr luftig, meditative Stimmung – ideal als ruhiges Desktop-Kunstwerk oder Druck.
 
-## 3. Kosmische Versöhnung
+## 3. [Kosmische Versöhnung](KosmischeVersöhnung)
 
 Zwei Universen (Wissenschaft links, Religion rechts) bewegen sich aufeinander zu. Bei Berührung entsteht ein pulsierender Moment der Versöhnung mit dem Schriftzug „VERSÖHNUNG“.
 
