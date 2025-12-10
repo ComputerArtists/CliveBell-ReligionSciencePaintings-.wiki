@@ -19,7 +19,7 @@ Der Baum steht für die Evolution des Glaubens selbst:
  ist es eine einfache rekursive Verzweigung, ähnlich der biologischen Evolution.
 Spirituell gesehen ist es der eine Lebensbaum, der sich in tausend Richtungen entfaltet, ohne seine Einheit zu verlieren.
 
-##Poetische Essenz
+## Poetische Essenz
 ### Alle Wege führen nicht nach Rom,
 ### sondern wachsen aus derselben Wurzel
 ### und tragen am Ende doch verschiedene, gleichermaßen heilige Früchte.
