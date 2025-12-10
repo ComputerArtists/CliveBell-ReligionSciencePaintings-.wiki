@@ -5,7 +5,7 @@ Welcome to the CliveBell-ReligionSciencePaintings- wiki!
 Drei poetische, interaktive Visualisierungen zum Thema Glaube und Wissenschaft.
 Alle Skripte laufen in Processing 4/5 (P2D-Renderer), benötigen keine externen Bibliotheken und sind sofort startklar.
 
-## 1. Glaube und Gravitation
+## 1. [Glaube und Gravitation](GlaubeUndGravitation)
 
 Ein goldenes/rotierendes religiöses Symbol (Kreuz, Davidstern, Halbmond, Om, Yin-Yang oder bunter Mix) zieht leuchtende Partikel an, die wie wissenschaftliche Erkenntnisse darum kreisen.
 
